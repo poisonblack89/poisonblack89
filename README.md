@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ehsan Jowkar | احسان جوکار
 
-<!--
-**poisonblack89/poisonblack89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder of [EJ Vanguard](https://ejvanguard.com)**
 
-Here are some ideas to get you started:
+I work across IT infrastructure, network engineering, defensive cybersecurity, and web development. My focus is on secure, maintainable systems, practical engineering and clear technical documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering focus
+
+- Network infrastructure: Cisco and MikroTik
+- Defensive cybersecurity, firewalls and CIS-based hardening
+- Servers, storage, virtualization and cloud systems
+- Web development, software engineering and automation
+
+## Public resources
+
+- [EJ Vanguard](https://ejvanguard.com) — engineering services and technical resources
+- [Vanguard X-Ray](https://xray.ejvanguard.com) — website analysis and technical assessment
+- [LinkedIn](https://www.linkedin.com/in/ehsanjowkar/) — professional profile
+
+## فارسی
+
+احسان جوکار، بنیان‌گذار EJ Vanguard. حوزه فعالیت من زیرساخت فناوری اطلاعات، شبکه، امنیت دفاعی، طراحی وب و اتوماسیون است. تمرکز من بر راهکارهای عملی، امنیت و نگهداری‌پذیری سیستم‌هاست.
+
+[وب‌سایت EJ Vanguard](https://ejvanguard.com) · [LinkedIn](https://www.linkedin.com/in/ehsanjowkar/)
